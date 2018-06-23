@@ -16,4 +16,6 @@ In order to, for example, edit the amount of minutes it takes for an episode to 
 
 where `newValue` can be any integer.
 
+> Tip: See all configurable values by setting the `EM_config` objective to display on the sidebar.
+
 This won't directly apply the new value and will only affect the timer the next time it tries to load the configured amount. If a direct effect is desired, the `episode_markers:config/apply` function will directly apply the new configuration. This will then actually trash any progress on running timers, just like reloading a data pack would do.
