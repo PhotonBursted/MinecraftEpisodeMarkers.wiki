@@ -18,4 +18,17 @@ where `newValue` can be any integer.
 
 > Tip: See all configurable values by setting the `EM_config` objective to display on the sidebar.
 
-This won't directly apply the new value and will only affect the timer the next time it tries to load the configured amount. If a direct effect is desired, the `episode_markers:config/apply` function will directly apply the new configuration. This will then actually trash any progress on running timers, just like reloading a data pack would do.
+This won't directly apply the new value and will only affect the timer the next time it tries to load the configured amount. If a direct effect is desired, the `episode_markers:config/apply` function will directly apply the new configuration. This will then actually throw away any progress on running timers, just like reloading a data pack would do.
+
+## Options
+The following options are configurable:
+
+|   Name on scoreboard   |                               Description                               | Possible values | Default |
+|:----------------------:|:-----------------------------------------------------------------------:|:---------------:|:-------:|
+| AutoStartDaylightCycle |  Whether or not to resume the daylight cycle when the timer is running  |      0 or 1     |    1    |
+|  AutoStopDaylightCycle | Whether or not to stop the daylight cycle when the timer is not running |      0 or 1     |    0    |
+|         Episode        |                   The episode to start the count with                   |   any integer   |    1    |
+|    MinutesPerEpisode   |                   The amount of minutes in an episode                   |   any integer   |    20   |
+|   NotifyEpisodeMarker  |      Whether or not to send a text message at the end of an episode     |      0 or 1     |    1    |
+|    PauseAtEpisodeEnd   |        Whether or not to pause the timer when an episode finishes       |      0 or 1     |    0    |
+|    SecondsPerMinute    |                    The amount of seconds in a minute                    |   any integer   |    60   |
